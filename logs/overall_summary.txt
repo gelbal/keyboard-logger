@@ -1,0 +1,145 @@
+📊 OVERALL KEYBOARD USAGE SUMMARY
+Generated: 2025-08-01 12:51:51
+Period: 2025-07-28 to 2025-07-31 (4 days)
+======================================================================
+
+🔗 TOP KEY COMBINATIONS (ALL TIME)
+-----------------------------------
+ 1. cmd + tab                        1852 times
+ 2. cmd + v                           567 times
+ 3. cmd + c                           528 times
+ 4. shift + space                     450 times
+ 5. shift + I                         387 times
+ 6. cmd + w                           365 times
+ 7. shift + enter                     253 times
+ 8. shift + backspace                 235 times
+ 9. cmd + a                           192 times
+10. shift + e                         190 times
+11. cmd + s                           186 times
+12. cmd + t                           180 times
+13. cmd + right                       168 times
+14. cmd + z                           151 times
+15. cmd + f                           150 times
+16. shift + right                     139 times
+17. shift + t                         137 times
+18. shift + T                         135 times
+19. shift + S                         131 times
+20. cmd + left                        126 times
+21. shift + left                      126 times
+22. shift + o                         123 times
+23. cmd + shift + left                119 times
+24. shift + ?                         116 times
+25. shift + L                         112 times
+26. shift + :                         111 times
+27. shift + i                         104 times
+28. shift + "                         102 times
+29. shift + s                         100 times
+30. shift + a                          99 times
+31. cmd + enter                        95 times
+32. shift + (                          94 times
+33. shift + )                          92 times
+34. shift + W                          91 times
+35. shift + _                          81 times
+36. shift + C                          80 times
+37. ctrl + down                        78 times
+38. shift + n                          76 times
+39. shift + r                          75 times
+40. shift + A                          73 times
+41. shift + l                          70 times
+42. shift + !                          68 times
+43. cmd + x                            63 times
+44. shift + m                          63 times
+45. shift + P                          62 times
+46. shift + H                          60 times
+47. shift + h                          56 times
+48. cmd + shift + tab                  56 times
+49. shift + O                          54 times
+50. shift + E                          51 times
+
+🚫 TOP NON-CAPITALIZATION KEY COMBINATIONS (ALL TIME)
+----------------------------------------------------
+ 1. cmd + tab                        1852 times
+ 2. cmd + v                           567 times
+ 3. cmd + c                           528 times
+ 4. shift + space                     450 times
+ 5. cmd + w                           365 times
+ 6. shift + enter                     253 times
+ 7. shift + backspace                 235 times
+ 8. cmd + a                           192 times
+ 9. cmd + s                           186 times
+10. cmd + t                           180 times
+11. cmd + right                       168 times
+12. cmd + z                           151 times
+13. cmd + f                           150 times
+14. shift + right                     139 times
+15. cmd + left                        126 times
+16. shift + left                      126 times
+17. cmd + shift + left                119 times
+18. shift + ?                         116 times
+19. shift + :                         111 times
+20. shift + "                         102 times
+21. cmd + enter                        95 times
+22. shift + (                          94 times
+23. shift + )                          92 times
+24. shift + _                          81 times
+25. ctrl + down                        78 times
+26. shift + !                          68 times
+27. cmd + x                            63 times
+28. cmd + shift + tab                  56 times
+29. shift + .                          44 times
+30. cmd + shift + v                    44 times
+
+⌨️  TOP SPECIAL KEYS (ALL TIME)
+------------------------------
+ 1. Enter                            1240 times
+ 2. Arrow Right                      1002 times
+ 3. Arrow Left                        847 times
+ 4. Arrow Down                        801 times
+ 5. Arrow Up                          449 times
+ 6. Escape                            210 times
+ 7. Tilde (~)                         195 times
+ 8. Tab                               156 times
+ 9. Volume Up                          13 times
+10. Volume Down                         9 times
+11. Command                             6 times
+12. f13                                 4 times
+13. End                                 4 times
+14. Play/Pause                          3 times
+15. Caps Lock                           3 times
+16. Shift                               3 times
+17. Page Down                           2 times
+18. Home                                2 times
+19. Page Up                             1 times
+
+💬 TOP COMMON PHRASES (ALL TIME)
+--------------------------------
+ 1. "on the"..................................  36 times
+ 2. "of the"..................................  32 times
+ 3. "in the"..................................  31 times
+ 4. "want to".................................  21 times
+ 5. "a new"...................................  17 times
+ 6. "with the"................................  17 times
+ 7. "for the".................................  17 times
+ 8. "the same"................................  16 times
+ 9. "a couple"................................  14 times
+10. "couple of"...............................  14 times
+11. "a couple of".............................  14 times
+12. "the signup"..............................  13 times
+13. "we have".................................  11 times
+14. "at the"..................................  11 times
+15. "an you"..................................  11 times
+16. "like to".................................  11 times
+17. "the chart"...............................  11 times
+18. "see the".................................  10 times
+19. "have the"................................   9 times
+20. "need to".................................   9 times
+
+📈 OVERALL STATISTICS
+--------------------
+Days tracked:                   4
+Total key combinations pressed: 10,583
+Total individual keys pressed:  4,950
+Unique combinations used:       200
+Unique individual keys used:    13
+Total keyboard interactions:    15,533
+Average daily interactions:     3,883
